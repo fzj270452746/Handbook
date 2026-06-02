@@ -1,0 +1,26 @@
+PODS:
+  - Adjust (5.6.2):
+    - Adjust/Adjust (= 5.6.2)
+  - Adjust/Adjust (5.6.2):
+    - AdjustSignature (= 3.67.0)
+  - AdjustSignature (3.67.0)
+  - Reachability (3.7.7)
+
+DEPENDENCIES:
+  - Adjust
+  - Reachability
+
+SPEC REPOS:
+  trunk:
+    - Adjust
+    - AdjustSignature
+    - Reachability
+
+SPEC CHECKSUMS:
+  Adjust: 62ea53a252534df416676e7ac2f1558d60e6e39e
+  AdjustSignature: 9498705a4ac67b719e31828be4d74fbb8656950c
+  Reachability: 8bf74b755b2993968c344b465c13e602db2b1044
+
+PODFILE CHECKSUM: 50ea89d14405417f3771c9508272c3c32d2d0104
+
+COCOAPODS: 1.16.2

@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(xcodebuild -project Handbook.xcodeproj -scheme Handbook -destination 'generic/platform=iOS Simulator' -configuration Debug build)"
+    ]
+  }
+}
